@@ -1,0 +1,10 @@
+numpy
+scipy
+scikit-learn
+librosa
+resemblyzer        # веса внутри пакета, регистрация не нужна
+noisereduce        # шумоподавление (лёгкое)
+speechbrain        # для TSE-бэкенда sepformer и эмбеддингов ecapa (модели публичные, без токена)
+# необязательно:
+# denoiser         # шумоподавление dns64 (веса качаются без регистрации)
+# git+https://github.com/wenet-e2e/wesep.git   # TSE-бэкенд wesep (нативный target-speaker extraction)

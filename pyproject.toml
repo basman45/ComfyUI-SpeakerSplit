@@ -1,0 +1,23 @@
+[project]
+name = "speaker-split-tse"
+description = "Split audio into two speakers by voice timbre (no tokens/registration), match speakers to reference voice samples, denoise noisy rooms and optionally run target speaker extraction. Outputs two timeline-aligned tracks with the other speaker muted, plus WAV export."
+version = "1.0.0"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "scipy",
+    "scikit-learn",
+    "librosa",
+    "resemblyzer",
+    "noisereduce",
+]
+
+[project.urls]
+Repository = "https://github.com/<YOUR_GITHUB_USER>/ComfyUI-SpeakerSplit"
+Documentation = "https://github.com/<YOUR_GITHUB_USER>/ComfyUI-SpeakerSplit#readme"
+"Bug Tracker" = "https://github.com/<YOUR_GITHUB_USER>/ComfyUI-SpeakerSplit/issues"
+
+[tool.comfy]
+PublisherId = "<YOUR_PUBLISHER_ID>"
+DisplayName = "Speaker Split + Target Speaker Extraction"
